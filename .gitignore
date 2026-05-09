@@ -1,0 +1,28 @@
+# Build artifacts
+/github-pp-cli
+/github-pp-mcp
+*.exe
+*.test
+*.out
+
+# Generated reports (re-emitted on every shipcheck run)
+/dogfood-results.json
+/workflow-verify-report.json
+/tools-manifest.json
+
+# Local environment
+.env
+.env.local
+
+# Editor / OS noise
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Go workspace / module cache
+go.work
+go.work.sum
+
+# Vendor (we use modules, not vendor)
+/vendor/

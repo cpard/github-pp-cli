@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-05-08T17:39:16.224046Z",
+  "printing_press_version": "4.0.6",
+  "api_name": "github",
+  "display_name": "GitHub",
+  "cli_name": "github-pp-cli",
+  "spec_path": "/Users/kostaspardalis/printing-press/.runstate/cli-printing-press-fdd55d56/runs/20260508-100744/research/github-openapi.yaml",
+  "spec_format": "openapi3",
+  "spec_checksum": "sha256:328f1e306ffc1a29e3b9ef154796a41700eb02ae8ced7747595a5c62d593c3a2",
+  "run_id": "20260508-100744",
+  "catalog_entry": "github",
+  "category": "developer-tools",
+  "description": "Software development platform API",
+  "mcp_binary": "github-pp-mcp",
+  "mcp_tool_count": 1182,
+  "mcp_public_tool_count": 1182,
+  "mcp_ready": "full",
+  "auth_type": "none",
+  "novel_features": [
+    {
+      "name": "Per-user reviewer load",
+      "command": "reviewer-load",
+      "description": "See review load (given, received, pending) per teammate over a window — for 1:1 prep, perf cycles, and cross-squad rollups."
+    },
+    {
+      "name": "Cross-source FTS",
+      "command": "fts",
+      "description": "Full-text search across every cached issue, PR, commit, and release across every synced repo — bypasses GitHub's 1000-result cap."
+    },
+    {
+      "name": "Cross-entity activity rollup",
+      "command": "recent",
+      "description": "One command, all repos: PRs merged, issues closed, releases cut, runs failed since a watermark."
+    },
+    {
+      "name": "Workflow flake ranking",
+      "command": "flake-rank",
+      "description": "Per-job success rate over the last N runs of a workflow, ranked by flakiness with mean duration and last failure."
+    },
+    {
+      "name": "Tag-to-tag release diff",
+      "command": "release-diff",
+      "description": "Show PRs merged, issues closed, contributors, and files changed between two tags in one repo."
+    },
+    {
+      "name": "Bottleneck audit",
+      "command": "bottlenecks",
+      "description": "Surfaces PRs open \u003eN days awaiting review, PRs red \u003e24h, issues without a triage label after 48h."
+    },
+    {
+      "name": "PR mergeability ship-check",
+      "command": "pr ship-check",
+      "description": "One-shot rollup of required reviewers, branch-protection rules, all check runs, merge queue position, and conflicts. Typed exit (0=mergeable, 2=blocked, 3=conflicted)."
+    },
+    {
+      "name": "Main-branch redness attribution",
+      "command": "who-broke-main",
+      "description": "For each red main-branch run, the merge commit, PR, author, and elapsed-red duration."
+    },
+    {
+      "name": "Per-repo velocity stats",
+      "command": "velocity",
+      "description": "Per-repo throughput: PRs/day merged, median PR lifetime, p50 time-to-first-review, median CI duration."
+    }
+  ]
+}
